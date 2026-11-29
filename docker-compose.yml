@@ -1,0 +1,9 @@
+services:
+  nginx:
+    image: nginx:latest
+    container_name: nginx
+    ports:
+      - "8010:8080"
+    volumes:
+      - ./nginx.conf:/etc/nginx/nginx.conf  # ./ for rebuild nginx.conf
+      - ./index.html:/usr/share/nginx/html/myweb/index.html
